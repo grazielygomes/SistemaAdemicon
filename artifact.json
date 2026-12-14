@@ -1,0 +1,13 @@
+{
+  "nome": "ADEMICON - Painel de contratações e equipe",
+  "versao": "1.0.0",
+  "arquivo": "index.html",
+  "titulo_do_artefato": "ADEMICON",
+  "icone": "clipboard",
+  "capacidades": {
+    "db": {},
+    "user": {},
+    "downloads": {}
+  },
+  "contrato_testado": "0.2.96"
+}
